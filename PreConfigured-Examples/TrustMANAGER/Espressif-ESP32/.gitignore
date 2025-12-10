@@ -1,0 +1,24 @@
+# ESP-IDF build system
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.defaults.old
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+

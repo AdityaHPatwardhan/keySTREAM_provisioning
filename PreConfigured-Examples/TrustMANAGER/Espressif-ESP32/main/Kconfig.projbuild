@@ -1,0 +1,30 @@
+menu "keySTREAM ESP32 Example Configuration"
+
+    config WIFI_SSID
+        string "WiFi SSID"
+        default "myssid"
+        help
+            SSID (network name) for the example to connect to.
+
+    config WIFI_PASSWORD
+        string "WiFi Password"
+        default "mypassword"
+        help
+            WiFi password (WPA or WPA2) for the example to use.
+
+    config KEYSTREAM_DEVICE_PUBLIC_PROFILE_UID
+        string "keySTREAM Device Public Profile UID"
+        default ""
+        help
+            Device Public Profile UID from keySTREAM portal.
+            This should match your fleet profile configuration.
+
+    config AWS_IOT_ENDPOINT
+        string "AWS IoT Endpoint"
+        default "a1twresfnvgw1s-ats.iot.us-east-2.amazonaws.com"
+        help
+            AWS IoT Core endpoint URL.
+            Format: xxxxxxxxxxxxxx.iot.region.amazonaws.com
+
+endmenu
+

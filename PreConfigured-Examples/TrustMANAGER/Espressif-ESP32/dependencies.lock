@@ -1,0 +1,20 @@
+dependencies:
+  espressif/esp-cryptoauthlib:
+    component_hash: c15c00e7a3d8b13dcfd26ea064cb04f4c9c6aea1a734e3cc5276379104c48ce0
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.3'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 3.7.7~5
+  idf:
+    source:
+      type: idf
+    version: 6.1.0
+direct_dependencies:
+- espressif/esp-cryptoauthlib
+manifest_hash: 0ca302967e6d106d62af6e9fa993a53cb1c0e43649df5447d298e353731e2838
+target: esp32c3
+version: 2.0.0
